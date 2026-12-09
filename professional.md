@@ -20,4 +20,5 @@ My main areas of study include ancient religions, modernist literature, informat
 
 ## Writing
 
+- [Labyrinths dot Delaware landscape. Here's where & why to find them (The News Journal)](https://www.delawareonline.com/story/life/2026/11/18/where-to-find-labyrinths-delaware-build-your-own/92463156007/)
 - [Here's How Delaware Valley Wiccans Embrace the Spring Equinox (Delaware Today)](https://delawaretoday.com/life-style/spring-equinox/)
